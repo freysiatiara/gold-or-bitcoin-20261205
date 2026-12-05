@@ -1,6 +1,6 @@
-# Gold or Bitcoin: One Line, One Year Out
+# gold-or-bitcoin-20261205
 
-Entry for the make.fun bounty: https://make.fun/bounty/u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223
+Gold or Bitcoin: One Line, One Year Out — entry for the make.fun bounty: https://make.fun/bounty/u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223
 
 [![Bounty](https://make.fun/badge/u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223.svg)](https://make.fun/bounty/u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223)
 [![Rank](https://make.fun/badge/u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223/freysiatiara/gold-or-bitcoin-20261205/rank.svg)](https://make.fun/bounty/u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223)
