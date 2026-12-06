@@ -29,6 +29,8 @@ def output_path():
 def main():
     if not 1 <= len(LINE) <= 140:
         raise ValueError("entry line must be 1-140 characters, got %d" % len(LINE))
+    if LINE != LINE.strip():
+        raise ValueError("entry line must not start or end with whitespace")
     if "\n" in LINE or "\r" in LINE:
         raise ValueError("entry line must be a single line")
     LINE.encode("utf-8")
