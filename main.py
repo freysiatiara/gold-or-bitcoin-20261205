@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Gold or Bitcoin: One Line, One Year Out.
+"""Gold or Bitcoin: One Line, One Year Out — v2 entry.
 
 Writes a single line of plain text (max 140 characters) answering: a year
 from today, will gold or Bitcoin be the better store of value, and why?
@@ -10,9 +10,8 @@ joined with entry.txt, or /output/entry.txt by default.
 import os
 
 LINE = (
-    "Bitcoin: ETF inflows and corporate treasuries absorb the tiny "
-    "post-halving supply while gold faces a real-yield headwind if rates "
-    "stay high."
+    "Bitcoin: only 450 new coins a day meet ETF demand that bought ten "
+    "times that in 2025 \u2014 the supply shock is arithmetic, not hype."
 )
 
 
